@@ -135,12 +135,6 @@ Feito em grupo. Cuidei dos requisitos, das rotas do backend em Node.js e da publ
 
 <img src="assets/dark/divider.svg" width="960" alt="" />
 
-## O que estou construindo agora
-
-- Demo pública do Semente Cajuru
-- Pesquisa em Zero Trust para Tecnologia Operacional
-- Nova versão do Prontidão IA
-
 ## Contato
 
 <img src="assets/dark/projects/contact-pt.svg" width="960" alt="Aceita um matcha ou um cappuccino? Me chama para falar de cibersegurança, Zero Trust ou estágio." />
